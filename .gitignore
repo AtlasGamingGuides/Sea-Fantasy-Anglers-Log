@@ -1,0 +1,33 @@
+# Private player data and exports
+*.es3
+*.sav
+*.save
+*.vdf
+*progress-export*
+*tracker-export*
+SaveFile*
+Player.log
+Player-prev.log
+
+# Build artifacts and dependencies (built locally by installer)
+*.dll
+*.exe
+*.pdb
+*.bak
+BepInEx/
+*_Data/
+__pycache__/
+*.py[cod]
+bin/
+obj/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credentials / local configuration
+.env
+.env.*
+*.token
+*.pem
+*.key
