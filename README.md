@@ -4,6 +4,8 @@
 
 An unofficial companion for Sea Fantasy with a read-only browser save tracker and optional BepInEx native advisors. Built for player progression and achievement completion, with no automatic fishing, selling or crafting.
 
+[☕ Support on Ko-fi](https://ko-fi.com/atlasgamingguides) · Optional tips are appreciated. The companion remains free.
+
 ![Angler's Log dashboard showing live save sync, level, gold, current rod and collection progress](docs/screenshots/tracker-overview.webp)
 
 *Live dashboard with save-synced progression, equipment and collection tracking.*
