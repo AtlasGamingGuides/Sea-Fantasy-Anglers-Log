@@ -17,8 +17,10 @@ An unofficial companion for Sea Fantasy with a read-only browser save tracker an
 1. Extract the entire ZIP to a regular folder.
 2. Install [Python 3 for Windows](https://www.python.org/downloads/windows/) (3.8+; a supported current version is recommended).
 3. Close the game and run **Install-Sea-Fantasy.cmd**. The installer can reuse BepInEx 5.4.x Mono or obtain the official Windows x64 loader with your consent. It builds and tests the plugins before replacing old companion DLLs.
-4. Run **Start-Sea-Fantasy.cmd**, keep the console and browser open, then launch Sea Fantasy through Steam.
+4. Run **Start-Sea-Fantasy.cmd** (or **Start-Sea-Fantasy-Native.cmd** — both launch the same tracker and sync service). Keep the console and browser open, then launch Sea Fantasy through Steam.
 5. Save in-game and select your save slot in the tracker's Settings.
+
+You only need to run one of the Start launchers. The optional native overlay loads through BepInEx when the game starts; there is no separate native overlay launcher.
 
 For a browser-only tracker, skip the native installer. Open the HTML directly for manual import, or use the Start launcher for automatic sync.
 
